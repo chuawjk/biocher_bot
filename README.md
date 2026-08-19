@@ -1,3 +1,5 @@
+
+
 # 🧬 Biocher Bot 🧬
 
 Biocher Bot is a Telegram chatbot designed to answer questions on A Level Biology. Chatbot responses to user questions are based on retrieval-augmented generation  against a predefined knowledge base, such as a collection of relevant textbooks.
@@ -20,7 +22,7 @@ conda env create -f biocher-bot.yml
 
 Once all dependencies are installed, activate the newly-created environment using
 ```bash
-conda activate biocher-bot.yml
+conda activate biocher-bot
 ```
 
 
